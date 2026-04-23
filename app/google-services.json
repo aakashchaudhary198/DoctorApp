@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "658029114774",
+    "firebase_url": "https://doctorapp-b131d-default-rtdb.firebaseio.com",
+    "project_id": "doctorapp-b131d",
+    "storage_bucket": "doctorapp-b131d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:658029114774:android:94b2e52c1638c55db999b7",
+        "android_client_info": {
+          "package_name": "com.example.doctorapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhZ7WoklK_DgC36S6d4dxvtNEdjjvHc5I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
